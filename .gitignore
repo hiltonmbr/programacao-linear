@@ -11,3 +11,4 @@ build
 *.pdf
 .venv
 venv
+linear_programming.egg-info/
